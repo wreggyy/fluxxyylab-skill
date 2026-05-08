@@ -1,0 +1,9 @@
+﻿{
+  "name": "fluxxyylab",
+  "version": "1.0.0",
+  "description": "Cross-agent 300-persona debate skill for idea reaction forecasting, adoption scoring, and launch-risk analysis",
+  "compatible_agents": ["codex", "claude", "gemini"],
+  "entry": "SKILL.md",
+  "outputs": ["market_reaction_report", "launch_recommendation"],
+  "license": "MIT"
+}

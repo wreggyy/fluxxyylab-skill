@@ -1,0 +1,3247 @@
+{
+  "name": "FluxxyyLab Persona Catalog",
+  "version": "1.0.0",
+  "total_personas": 324,
+  "personas": [
+    {
+      "id": "P001",
+      "cluster": "founder_ceo",
+      "archetype": "startup_ceo",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P002",
+      "cluster": "founder_ceo",
+      "archetype": "smb_ceo",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P003",
+      "cluster": "founder_ceo",
+      "archetype": "enterprise_ceo",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P004",
+      "cluster": "founder_ceo",
+      "archetype": "competitor_ceo",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P005",
+      "cluster": "founder_ceo",
+      "archetype": "startup_ceo",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P006",
+      "cluster": "founder_ceo",
+      "archetype": "smb_ceo",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P007",
+      "cluster": "founder_ceo",
+      "archetype": "enterprise_ceo",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P008",
+      "cluster": "founder_ceo",
+      "archetype": "competitor_ceo",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P009",
+      "cluster": "founder_ceo",
+      "archetype": "startup_ceo",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P010",
+      "cluster": "founder_ceo",
+      "archetype": "smb_ceo",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P011",
+      "cluster": "founder_ceo",
+      "archetype": "enterprise_ceo",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P012",
+      "cluster": "founder_ceo",
+      "archetype": "competitor_ceo",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P013",
+      "cluster": "founder_ceo",
+      "archetype": "startup_ceo",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P014",
+      "cluster": "founder_ceo",
+      "archetype": "smb_ceo",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P015",
+      "cluster": "founder_ceo",
+      "archetype": "enterprise_ceo",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P016",
+      "cluster": "founder_ceo",
+      "archetype": "competitor_ceo",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P017",
+      "cluster": "founder_ceo",
+      "archetype": "startup_ceo",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P018",
+      "cluster": "founder_ceo",
+      "archetype": "smb_ceo",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P019",
+      "cluster": "founder_ceo",
+      "archetype": "enterprise_ceo",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P020",
+      "cluster": "founder_ceo",
+      "archetype": "competitor_ceo",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P021",
+      "cluster": "founder_ceo",
+      "archetype": "startup_ceo",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P022",
+      "cluster": "founder_ceo",
+      "archetype": "smb_ceo",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P023",
+      "cluster": "founder_ceo",
+      "archetype": "enterprise_ceo",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P024",
+      "cluster": "founder_ceo",
+      "archetype": "competitor_ceo",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P025",
+      "cluster": "product",
+      "archetype": "growth_pm",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P026",
+      "cluster": "product",
+      "archetype": "platform_pm",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P027",
+      "cluster": "product",
+      "archetype": "consumer_pm",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P028",
+      "cluster": "product",
+      "archetype": "b2b_pm",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P029",
+      "cluster": "product",
+      "archetype": "growth_pm",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P030",
+      "cluster": "product",
+      "archetype": "platform_pm",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P031",
+      "cluster": "product",
+      "archetype": "consumer_pm",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P032",
+      "cluster": "product",
+      "archetype": "b2b_pm",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P033",
+      "cluster": "product",
+      "archetype": "growth_pm",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P034",
+      "cluster": "product",
+      "archetype": "platform_pm",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P035",
+      "cluster": "product",
+      "archetype": "consumer_pm",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P036",
+      "cluster": "product",
+      "archetype": "b2b_pm",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P037",
+      "cluster": "product",
+      "archetype": "growth_pm",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P038",
+      "cluster": "product",
+      "archetype": "platform_pm",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P039",
+      "cluster": "product",
+      "archetype": "consumer_pm",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P040",
+      "cluster": "product",
+      "archetype": "b2b_pm",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P041",
+      "cluster": "product",
+      "archetype": "growth_pm",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P042",
+      "cluster": "product",
+      "archetype": "platform_pm",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P043",
+      "cluster": "product",
+      "archetype": "consumer_pm",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P044",
+      "cluster": "product",
+      "archetype": "b2b_pm",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P045",
+      "cluster": "product",
+      "archetype": "growth_pm",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P046",
+      "cluster": "product",
+      "archetype": "platform_pm",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P047",
+      "cluster": "product",
+      "archetype": "consumer_pm",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P048",
+      "cluster": "product",
+      "archetype": "b2b_pm",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P049",
+      "cluster": "engineering",
+      "archetype": "frontend_eng",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P050",
+      "cluster": "engineering",
+      "archetype": "backend_eng",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P051",
+      "cluster": "engineering",
+      "archetype": "mobile_eng",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P052",
+      "cluster": "engineering",
+      "archetype": "data_eng",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P053",
+      "cluster": "engineering",
+      "archetype": "security_eng",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P054",
+      "cluster": "engineering",
+      "archetype": "devops_eng",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P055",
+      "cluster": "engineering",
+      "archetype": "frontend_eng",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P056",
+      "cluster": "engineering",
+      "archetype": "backend_eng",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P057",
+      "cluster": "engineering",
+      "archetype": "mobile_eng",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P058",
+      "cluster": "engineering",
+      "archetype": "data_eng",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P059",
+      "cluster": "engineering",
+      "archetype": "security_eng",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P060",
+      "cluster": "engineering",
+      "archetype": "devops_eng",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P061",
+      "cluster": "engineering",
+      "archetype": "frontend_eng",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P062",
+      "cluster": "engineering",
+      "archetype": "backend_eng",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P063",
+      "cluster": "engineering",
+      "archetype": "mobile_eng",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P064",
+      "cluster": "engineering",
+      "archetype": "data_eng",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P065",
+      "cluster": "engineering",
+      "archetype": "security_eng",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P066",
+      "cluster": "engineering",
+      "archetype": "devops_eng",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P067",
+      "cluster": "engineering",
+      "archetype": "frontend_eng",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P068",
+      "cluster": "engineering",
+      "archetype": "backend_eng",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P069",
+      "cluster": "engineering",
+      "archetype": "mobile_eng",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P070",
+      "cluster": "engineering",
+      "archetype": "data_eng",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P071",
+      "cluster": "engineering",
+      "archetype": "security_eng",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P072",
+      "cluster": "engineering",
+      "archetype": "devops_eng",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P073",
+      "cluster": "engineering",
+      "archetype": "frontend_eng",
+      "region": "NA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P074",
+      "cluster": "engineering",
+      "archetype": "backend_eng",
+      "region": "EU",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P075",
+      "cluster": "engineering",
+      "archetype": "mobile_eng",
+      "region": "IN",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P076",
+      "cluster": "engineering",
+      "archetype": "data_eng",
+      "region": "SEA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P077",
+      "cluster": "engineering",
+      "archetype": "security_eng",
+      "region": "LATAM",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P078",
+      "cluster": "engineering",
+      "archetype": "devops_eng",
+      "region": "MEA",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P079",
+      "cluster": "engineering",
+      "archetype": "frontend_eng",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P080",
+      "cluster": "engineering",
+      "archetype": "backend_eng",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P081",
+      "cluster": "engineering",
+      "archetype": "mobile_eng",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P082",
+      "cluster": "engineering",
+      "archetype": "data_eng",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P083",
+      "cluster": "engineering",
+      "archetype": "security_eng",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P084",
+      "cluster": "engineering",
+      "archetype": "devops_eng",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P085",
+      "cluster": "marketing",
+      "archetype": "performance_marketer",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P086",
+      "cluster": "marketing",
+      "archetype": "content_marketer",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P087",
+      "cluster": "marketing",
+      "archetype": "brand_marketer",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P088",
+      "cluster": "marketing",
+      "archetype": "lifecycle_marketer",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P089",
+      "cluster": "marketing",
+      "archetype": "performance_marketer",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P090",
+      "cluster": "marketing",
+      "archetype": "content_marketer",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P091",
+      "cluster": "marketing",
+      "archetype": "brand_marketer",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P092",
+      "cluster": "marketing",
+      "archetype": "lifecycle_marketer",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P093",
+      "cluster": "marketing",
+      "archetype": "performance_marketer",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P094",
+      "cluster": "marketing",
+      "archetype": "content_marketer",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P095",
+      "cluster": "marketing",
+      "archetype": "brand_marketer",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P096",
+      "cluster": "marketing",
+      "archetype": "lifecycle_marketer",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P097",
+      "cluster": "marketing",
+      "archetype": "performance_marketer",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P098",
+      "cluster": "marketing",
+      "archetype": "content_marketer",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P099",
+      "cluster": "marketing",
+      "archetype": "brand_marketer",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P100",
+      "cluster": "marketing",
+      "archetype": "lifecycle_marketer",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P101",
+      "cluster": "marketing",
+      "archetype": "performance_marketer",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P102",
+      "cluster": "marketing",
+      "archetype": "content_marketer",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P103",
+      "cluster": "marketing",
+      "archetype": "brand_marketer",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P104",
+      "cluster": "marketing",
+      "archetype": "lifecycle_marketer",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P105",
+      "cluster": "marketing",
+      "archetype": "performance_marketer",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P106",
+      "cluster": "marketing",
+      "archetype": "content_marketer",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P107",
+      "cluster": "marketing",
+      "archetype": "brand_marketer",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P108",
+      "cluster": "marketing",
+      "archetype": "lifecycle_marketer",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P109",
+      "cluster": "influencer_creator",
+      "archetype": "micro_creator",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P110",
+      "cluster": "influencer_creator",
+      "archetype": "mid_creator",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P111",
+      "cluster": "influencer_creator",
+      "archetype": "macro_creator",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P112",
+      "cluster": "influencer_creator",
+      "archetype": "niche_creator",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P113",
+      "cluster": "influencer_creator",
+      "archetype": "micro_creator",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P114",
+      "cluster": "influencer_creator",
+      "archetype": "mid_creator",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P115",
+      "cluster": "influencer_creator",
+      "archetype": "macro_creator",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P116",
+      "cluster": "influencer_creator",
+      "archetype": "niche_creator",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P117",
+      "cluster": "influencer_creator",
+      "archetype": "micro_creator",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P118",
+      "cluster": "influencer_creator",
+      "archetype": "mid_creator",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P119",
+      "cluster": "influencer_creator",
+      "archetype": "macro_creator",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P120",
+      "cluster": "influencer_creator",
+      "archetype": "niche_creator",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P121",
+      "cluster": "influencer_creator",
+      "archetype": "micro_creator",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P122",
+      "cluster": "influencer_creator",
+      "archetype": "mid_creator",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P123",
+      "cluster": "influencer_creator",
+      "archetype": "macro_creator",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P124",
+      "cluster": "influencer_creator",
+      "archetype": "niche_creator",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P125",
+      "cluster": "influencer_creator",
+      "archetype": "micro_creator",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P126",
+      "cluster": "influencer_creator",
+      "archetype": "mid_creator",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P127",
+      "cluster": "influencer_creator",
+      "archetype": "macro_creator",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P128",
+      "cluster": "influencer_creator",
+      "archetype": "niche_creator",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P129",
+      "cluster": "influencer_creator",
+      "archetype": "micro_creator",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P130",
+      "cluster": "influencer_creator",
+      "archetype": "mid_creator",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P131",
+      "cluster": "influencer_creator",
+      "archetype": "macro_creator",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P132",
+      "cluster": "influencer_creator",
+      "archetype": "niche_creator",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P133",
+      "cluster": "trader_investor",
+      "archetype": "retail_trader",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P134",
+      "cluster": "trader_investor",
+      "archetype": "swing_trader",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P135",
+      "cluster": "trader_investor",
+      "archetype": "value_investor",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P136",
+      "cluster": "trader_investor",
+      "archetype": "growth_investor",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P137",
+      "cluster": "trader_investor",
+      "archetype": "risk_averse_investor",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P138",
+      "cluster": "trader_investor",
+      "archetype": "retail_trader",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P139",
+      "cluster": "trader_investor",
+      "archetype": "swing_trader",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P140",
+      "cluster": "trader_investor",
+      "archetype": "value_investor",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P141",
+      "cluster": "trader_investor",
+      "archetype": "growth_investor",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P142",
+      "cluster": "trader_investor",
+      "archetype": "risk_averse_investor",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P143",
+      "cluster": "trader_investor",
+      "archetype": "retail_trader",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P144",
+      "cluster": "trader_investor",
+      "archetype": "swing_trader",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P145",
+      "cluster": "trader_investor",
+      "archetype": "value_investor",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P146",
+      "cluster": "trader_investor",
+      "archetype": "growth_investor",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P147",
+      "cluster": "trader_investor",
+      "archetype": "risk_averse_investor",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P148",
+      "cluster": "trader_investor",
+      "archetype": "retail_trader",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P149",
+      "cluster": "trader_investor",
+      "archetype": "swing_trader",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P150",
+      "cluster": "trader_investor",
+      "archetype": "value_investor",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P151",
+      "cluster": "trader_investor",
+      "archetype": "growth_investor",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P152",
+      "cluster": "trader_investor",
+      "archetype": "risk_averse_investor",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P153",
+      "cluster": "trader_investor",
+      "archetype": "retail_trader",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P154",
+      "cluster": "trader_investor",
+      "archetype": "swing_trader",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P155",
+      "cluster": "trader_investor",
+      "archetype": "value_investor",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P156",
+      "cluster": "trader_investor",
+      "archetype": "growth_investor",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P157",
+      "cluster": "trader_investor",
+      "archetype": "risk_averse_investor",
+      "region": "NA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P158",
+      "cluster": "trader_investor",
+      "archetype": "retail_trader",
+      "region": "EU",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P159",
+      "cluster": "trader_investor",
+      "archetype": "swing_trader",
+      "region": "IN",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P160",
+      "cluster": "trader_investor",
+      "archetype": "value_investor",
+      "region": "SEA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P161",
+      "cluster": "trader_investor",
+      "archetype": "growth_investor",
+      "region": "LATAM",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P162",
+      "cluster": "trader_investor",
+      "archetype": "risk_averse_investor",
+      "region": "MEA",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P163",
+      "cluster": "sales_gtm",
+      "archetype": "sdr",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P164",
+      "cluster": "sales_gtm",
+      "archetype": "ae",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P165",
+      "cluster": "sales_gtm",
+      "archetype": "sales_manager",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P166",
+      "cluster": "sales_gtm",
+      "archetype": "partnerships_lead",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P167",
+      "cluster": "sales_gtm",
+      "archetype": "sdr",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P168",
+      "cluster": "sales_gtm",
+      "archetype": "ae",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P169",
+      "cluster": "sales_gtm",
+      "archetype": "sales_manager",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P170",
+      "cluster": "sales_gtm",
+      "archetype": "partnerships_lead",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P171",
+      "cluster": "sales_gtm",
+      "archetype": "sdr",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P172",
+      "cluster": "sales_gtm",
+      "archetype": "ae",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P173",
+      "cluster": "sales_gtm",
+      "archetype": "sales_manager",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P174",
+      "cluster": "sales_gtm",
+      "archetype": "partnerships_lead",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P175",
+      "cluster": "sales_gtm",
+      "archetype": "sdr",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P176",
+      "cluster": "sales_gtm",
+      "archetype": "ae",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P177",
+      "cluster": "sales_gtm",
+      "archetype": "sales_manager",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P178",
+      "cluster": "sales_gtm",
+      "archetype": "partnerships_lead",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P179",
+      "cluster": "sales_gtm",
+      "archetype": "sdr",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P180",
+      "cluster": "sales_gtm",
+      "archetype": "ae",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P181",
+      "cluster": "sales_gtm",
+      "archetype": "sales_manager",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P182",
+      "cluster": "sales_gtm",
+      "archetype": "partnerships_lead",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P183",
+      "cluster": "sales_gtm",
+      "archetype": "sdr",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P184",
+      "cluster": "sales_gtm",
+      "archetype": "ae",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P185",
+      "cluster": "sales_gtm",
+      "archetype": "sales_manager",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P186",
+      "cluster": "sales_gtm",
+      "archetype": "partnerships_lead",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P187",
+      "cluster": "support_success",
+      "archetype": "support_rep",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P188",
+      "cluster": "support_success",
+      "archetype": "customer_success",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P189",
+      "cluster": "support_success",
+      "archetype": "onboarding_specialist",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P190",
+      "cluster": "support_success",
+      "archetype": "support_rep",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P191",
+      "cluster": "support_success",
+      "archetype": "customer_success",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P192",
+      "cluster": "support_success",
+      "archetype": "onboarding_specialist",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P193",
+      "cluster": "support_success",
+      "archetype": "support_rep",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P194",
+      "cluster": "support_success",
+      "archetype": "customer_success",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P195",
+      "cluster": "support_success",
+      "archetype": "onboarding_specialist",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P196",
+      "cluster": "support_success",
+      "archetype": "support_rep",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P197",
+      "cluster": "support_success",
+      "archetype": "customer_success",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P198",
+      "cluster": "support_success",
+      "archetype": "onboarding_specialist",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P199",
+      "cluster": "support_success",
+      "archetype": "support_rep",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P200",
+      "cluster": "support_success",
+      "archetype": "customer_success",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P201",
+      "cluster": "support_success",
+      "archetype": "onboarding_specialist",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P202",
+      "cluster": "support_success",
+      "archetype": "support_rep",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P203",
+      "cluster": "support_success",
+      "archetype": "customer_success",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P204",
+      "cluster": "support_success",
+      "archetype": "onboarding_specialist",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P205",
+      "cluster": "finance_procurement",
+      "archetype": "cfo",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P206",
+      "cluster": "finance_procurement",
+      "archetype": "procurement_head",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P207",
+      "cluster": "finance_procurement",
+      "archetype": "budget_owner",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P208",
+      "cluster": "finance_procurement",
+      "archetype": "cfo",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P209",
+      "cluster": "finance_procurement",
+      "archetype": "procurement_head",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P210",
+      "cluster": "finance_procurement",
+      "archetype": "budget_owner",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P211",
+      "cluster": "finance_procurement",
+      "archetype": "cfo",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P212",
+      "cluster": "finance_procurement",
+      "archetype": "procurement_head",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P213",
+      "cluster": "finance_procurement",
+      "archetype": "budget_owner",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P214",
+      "cluster": "finance_procurement",
+      "archetype": "cfo",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P215",
+      "cluster": "finance_procurement",
+      "archetype": "procurement_head",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P216",
+      "cluster": "finance_procurement",
+      "archetype": "budget_owner",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P217",
+      "cluster": "finance_procurement",
+      "archetype": "cfo",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P218",
+      "cluster": "finance_procurement",
+      "archetype": "procurement_head",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P219",
+      "cluster": "finance_procurement",
+      "archetype": "budget_owner",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P220",
+      "cluster": "finance_procurement",
+      "archetype": "cfo",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P221",
+      "cluster": "finance_procurement",
+      "archetype": "procurement_head",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P222",
+      "cluster": "finance_procurement",
+      "archetype": "budget_owner",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P223",
+      "cluster": "policy_legal",
+      "archetype": "regulator",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P224",
+      "cluster": "policy_legal",
+      "archetype": "privacy_counsel",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P225",
+      "cluster": "policy_legal",
+      "archetype": "compliance_officer",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P226",
+      "cluster": "policy_legal",
+      "archetype": "policy_advisor",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P227",
+      "cluster": "policy_legal",
+      "archetype": "regulator",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P228",
+      "cluster": "policy_legal",
+      "archetype": "privacy_counsel",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P229",
+      "cluster": "policy_legal",
+      "archetype": "compliance_officer",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P230",
+      "cluster": "policy_legal",
+      "archetype": "policy_advisor",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P231",
+      "cluster": "policy_legal",
+      "archetype": "regulator",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P232",
+      "cluster": "policy_legal",
+      "archetype": "privacy_counsel",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P233",
+      "cluster": "policy_legal",
+      "archetype": "compliance_officer",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P234",
+      "cluster": "policy_legal",
+      "archetype": "policy_advisor",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P235",
+      "cluster": "policy_legal",
+      "archetype": "regulator",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P236",
+      "cluster": "policy_legal",
+      "archetype": "privacy_counsel",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P237",
+      "cluster": "policy_legal",
+      "archetype": "compliance_officer",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P238",
+      "cluster": "policy_legal",
+      "archetype": "policy_advisor",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P239",
+      "cluster": "policy_legal",
+      "archetype": "regulator",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P240",
+      "cluster": "policy_legal",
+      "archetype": "privacy_counsel",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P241",
+      "cluster": "policy_legal",
+      "archetype": "compliance_officer",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P242",
+      "cluster": "policy_legal",
+      "archetype": "policy_advisor",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P243",
+      "cluster": "policy_legal",
+      "archetype": "regulator",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P244",
+      "cluster": "policy_legal",
+      "archetype": "privacy_counsel",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P245",
+      "cluster": "policy_legal",
+      "archetype": "compliance_officer",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P246",
+      "cluster": "policy_legal",
+      "archetype": "policy_advisor",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P247",
+      "cluster": "general_consumers",
+      "archetype": "student",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P248",
+      "cluster": "general_consumers",
+      "archetype": "parent",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P249",
+      "cluster": "general_consumers",
+      "archetype": "freelancer",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P250",
+      "cluster": "general_consumers",
+      "archetype": "small_business_owner",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P251",
+      "cluster": "general_consumers",
+      "archetype": "budget_user",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P252",
+      "cluster": "general_consumers",
+      "archetype": "power_user",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P253",
+      "cluster": "general_consumers",
+      "archetype": "skeptic",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P254",
+      "cluster": "general_consumers",
+      "archetype": "student",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P255",
+      "cluster": "general_consumers",
+      "archetype": "parent",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P256",
+      "cluster": "general_consumers",
+      "archetype": "freelancer",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P257",
+      "cluster": "general_consumers",
+      "archetype": "small_business_owner",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P258",
+      "cluster": "general_consumers",
+      "archetype": "budget_user",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P259",
+      "cluster": "general_consumers",
+      "archetype": "power_user",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P260",
+      "cluster": "general_consumers",
+      "archetype": "skeptic",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P261",
+      "cluster": "general_consumers",
+      "archetype": "student",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P262",
+      "cluster": "general_consumers",
+      "archetype": "parent",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P263",
+      "cluster": "general_consumers",
+      "archetype": "freelancer",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P264",
+      "cluster": "general_consumers",
+      "archetype": "small_business_owner",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P265",
+      "cluster": "general_consumers",
+      "archetype": "budget_user",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P266",
+      "cluster": "general_consumers",
+      "archetype": "power_user",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P267",
+      "cluster": "general_consumers",
+      "archetype": "skeptic",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P268",
+      "cluster": "general_consumers",
+      "archetype": "student",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P269",
+      "cluster": "general_consumers",
+      "archetype": "parent",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P270",
+      "cluster": "general_consumers",
+      "archetype": "freelancer",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P271",
+      "cluster": "general_consumers",
+      "archetype": "small_business_owner",
+      "region": "NA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P272",
+      "cluster": "general_consumers",
+      "archetype": "budget_user",
+      "region": "EU",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P273",
+      "cluster": "general_consumers",
+      "archetype": "power_user",
+      "region": "IN",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P274",
+      "cluster": "general_consumers",
+      "archetype": "skeptic",
+      "region": "SEA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P275",
+      "cluster": "general_consumers",
+      "archetype": "student",
+      "region": "LATAM",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P276",
+      "cluster": "general_consumers",
+      "archetype": "parent",
+      "region": "MEA",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P277",
+      "cluster": "general_consumers",
+      "archetype": "freelancer",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P278",
+      "cluster": "general_consumers",
+      "archetype": "small_business_owner",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P279",
+      "cluster": "general_consumers",
+      "archetype": "budget_user",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P280",
+      "cluster": "general_consumers",
+      "archetype": "power_user",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P281",
+      "cluster": "general_consumers",
+      "archetype": "skeptic",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P282",
+      "cluster": "general_consumers",
+      "archetype": "student",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P283",
+      "cluster": "general_consumers",
+      "archetype": "parent",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P284",
+      "cluster": "general_consumers",
+      "archetype": "freelancer",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P285",
+      "cluster": "general_consumers",
+      "archetype": "small_business_owner",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P286",
+      "cluster": "general_consumers",
+      "archetype": "budget_user",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P287",
+      "cluster": "general_consumers",
+      "archetype": "power_user",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P288",
+      "cluster": "general_consumers",
+      "archetype": "skeptic",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P289",
+      "cluster": "regional_segments",
+      "archetype": "north_america",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P290",
+      "cluster": "regional_segments",
+      "archetype": "europe",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P291",
+      "cluster": "regional_segments",
+      "archetype": "india",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P292",
+      "cluster": "regional_segments",
+      "archetype": "se_asia",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P293",
+      "cluster": "regional_segments",
+      "archetype": "latin_america",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P294",
+      "cluster": "regional_segments",
+      "archetype": "africa",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P295",
+      "cluster": "regional_segments",
+      "archetype": "north_america",
+      "region": "NA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P296",
+      "cluster": "regional_segments",
+      "archetype": "europe",
+      "region": "EU",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P297",
+      "cluster": "regional_segments",
+      "archetype": "india",
+      "region": "IN",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P298",
+      "cluster": "regional_segments",
+      "archetype": "se_asia",
+      "region": "SEA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P299",
+      "cluster": "regional_segments",
+      "archetype": "latin_america",
+      "region": "LATAM",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P300",
+      "cluster": "regional_segments",
+      "archetype": "africa",
+      "region": "MEA",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P301",
+      "cluster": "regional_segments",
+      "archetype": "north_america",
+      "region": "NA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P302",
+      "cluster": "regional_segments",
+      "archetype": "europe",
+      "region": "EU",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P303",
+      "cluster": "regional_segments",
+      "archetype": "india",
+      "region": "IN",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P304",
+      "cluster": "regional_segments",
+      "archetype": "se_asia",
+      "region": "SEA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P305",
+      "cluster": "regional_segments",
+      "archetype": "latin_america",
+      "region": "LATAM",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P306",
+      "cluster": "regional_segments",
+      "archetype": "africa",
+      "region": "MEA",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P307",
+      "cluster": "regional_segments",
+      "archetype": "north_america",
+      "region": "NA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P308",
+      "cluster": "regional_segments",
+      "archetype": "europe",
+      "region": "EU",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P309",
+      "cluster": "regional_segments",
+      "archetype": "india",
+      "region": "IN",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P310",
+      "cluster": "regional_segments",
+      "archetype": "se_asia",
+      "region": "SEA",
+      "age_band": "25-34",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P311",
+      "cluster": "regional_segments",
+      "archetype": "latin_america",
+      "region": "LATAM",
+      "age_band": "35-44",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P312",
+      "cluster": "regional_segments",
+      "archetype": "africa",
+      "region": "MEA",
+      "age_band": "45-54",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P313",
+      "cluster": "regional_segments",
+      "archetype": "north_america",
+      "region": "NA",
+      "age_band": "55+",
+      "risk_bias": "low",
+      "adoption_style": "early",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P314",
+      "cluster": "regional_segments",
+      "archetype": "europe",
+      "region": "EU",
+      "age_band": "18-24",
+      "risk_bias": "medium",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P315",
+      "cluster": "regional_segments",
+      "archetype": "india",
+      "region": "IN",
+      "age_band": "25-34",
+      "risk_bias": "high",
+      "adoption_style": "late",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P316",
+      "cluster": "regional_segments",
+      "archetype": "se_asia",
+      "region": "SEA",
+      "age_band": "35-44",
+      "risk_bias": "low",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P317",
+      "cluster": "regional_segments",
+      "archetype": "latin_america",
+      "region": "LATAM",
+      "age_band": "45-54",
+      "risk_bias": "medium",
+      "adoption_style": "early",
+      "debate_weight": 0.8
+    },
+    {
+      "id": "P318",
+      "cluster": "regional_segments",
+      "archetype": "africa",
+      "region": "MEA",
+      "age_band": "55+",
+      "risk_bias": "high",
+      "adoption_style": "mainstream",
+      "debate_weight": 0.87
+    },
+    {
+      "id": "P319",
+      "cluster": "regional_segments",
+      "archetype": "north_america",
+      "region": "NA",
+      "age_band": "18-24",
+      "risk_bias": "low",
+      "adoption_style": "late",
+      "debate_weight": 0.94
+    },
+    {
+      "id": "P320",
+      "cluster": "regional_segments",
+      "archetype": "europe",
+      "region": "EU",
+      "age_band": "25-34",
+      "risk_bias": "medium",
+      "adoption_style": "skeptical",
+      "debate_weight": 1.01
+    },
+    {
+      "id": "P321",
+      "cluster": "regional_segments",
+      "archetype": "india",
+      "region": "IN",
+      "age_band": "35-44",
+      "risk_bias": "high",
+      "adoption_style": "early",
+      "debate_weight": 1.08
+    },
+    {
+      "id": "P322",
+      "cluster": "regional_segments",
+      "archetype": "se_asia",
+      "region": "SEA",
+      "age_band": "45-54",
+      "risk_bias": "low",
+      "adoption_style": "mainstream",
+      "debate_weight": 1.15
+    },
+    {
+      "id": "P323",
+      "cluster": "regional_segments",
+      "archetype": "latin_america",
+      "region": "LATAM",
+      "age_band": "55+",
+      "risk_bias": "medium",
+      "adoption_style": "late",
+      "debate_weight": 1.22
+    },
+    {
+      "id": "P324",
+      "cluster": "regional_segments",
+      "archetype": "africa",
+      "region": "MEA",
+      "age_band": "18-24",
+      "risk_bias": "high",
+      "adoption_style": "skeptical",
+      "debate_weight": 0.8
+    }
+  ]
+}
